@@ -1,0 +1,11 @@
+name: TreasuryX
+version: 0.1.001-BETA
+main: me.bananagrease.treasuryX.TreasuryX
+api-version: '1.21'
+authors: [ BananaGrease ]
+description: A spigot plugin to encourage easier trading via resource backed currency.
+commands:
+  TreasuryX:
+    description: Access All Of TreasuryX Content.
+    usage: No Such Command; /TreasuryX <See Tab-Complete>
+    aliases: [ tx ]

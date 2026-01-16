@@ -1,0 +1,16 @@
+Things to change:
+
+REALLY IMPORTANT: CHANGE MONEY HANDLING FROM DOUBLE TYPED DOLLARS, INTO LONG TYPED CENTS ( DO BEFORE REMOVE BETA/ALPHA VERSION TAG )
+also make a util class for currency handling so i dont have to copy paste shit everywhere :)
+
+1. Change DropGoldNuggetsListener to some kind of loot table.
+
+2. Change the recipies, so when you view one you can not complete yet, the ingredients had the correct lore attached, as the result item currently does
+
+4. Fix Custom Items Generator for being ass. the lore will be hard though
+
+5. Code that could be re-used as a function somewhere else should be converted into its own handler class for that exact use
+
+6. Functions should throw an exception when upon failure, not return some random value like null or -1.
+
+7. Add so when typing an alias for subcommand it shows tabcompletions for the name
